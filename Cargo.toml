@@ -1,0 +1,8 @@
+[package]
+name = "complex_datatypes"
+version = "0.1.0"
+edition = "2024"
+[[bin]]
+name="vector"
+path="src/vector.rs"
+[dependencies]
